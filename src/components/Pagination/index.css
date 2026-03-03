@@ -1,0 +1,30 @@
+.control-btn {
+  border: none;
+  background-color: #8b1c15;
+  color: #ffffff;
+  padding: 8px 16px;
+  margin: 0 10px;
+  border-radius: 8px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  cursor: pointer;
+  outline: none;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.control-btn:hover {
+  background-color: #a6261d;
+}
+
+.control-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.page-no {
+  margin: 0 12px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+}
